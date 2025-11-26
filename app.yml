@@ -1,0 +1,44 @@
+# Databricks App Configuration
+# Vermeer Fleet Analytics - Telematics & Performance Intelligence
+
+name: vermeer-analytics
+description: Comprehensive telematics and analytics platform for Vermeer equipment fleet management
+
+# Python backend command
+command: 
+  - "uvicorn"
+  - "run_app:app"
+  - "--host"
+  - "0.0.0.0"
+  - "--port"
+  - "8080"
+
+# Environment variables
+env:
+  - name: PYTHONUNBUFFERED
+    value: "1"
+  - name: FASTAPI_ENV
+    value: "production"
+
+# Compute resources configuration
+# Options: small (1 CPU, 2GB RAM), medium (2 CPU, 4GB RAM), large (4 CPU, 8GB RAM)
+resources:
+  size: "medium"
+
+# Optional: Databricks service integrations
+# Uncomment and configure these if you want to connect to real data sources
+
+# databricks:
+#   # Unity Catalog warehouse for SQL queries
+#   warehouse_id: "your-warehouse-id-here"
+#   
+#   # Model Serving endpoints (if using AI models)
+#   # model_serving_endpoints:
+#   #   - name: "fleet-prediction-model"
+#   #     endpoint: "your-model-endpoint"
+#   
+#   # Volumes (if you need to access Unity Catalog volumes)
+#   # volumes:
+#   #   - name: "telematics-data"
+#   #     path: "/Volumes/catalog/schema/volume"
+

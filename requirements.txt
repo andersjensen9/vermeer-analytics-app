@@ -1,0 +1,8 @@
+fastapi==0.121.2
+uvicorn==0.38.0
+requests==2.32.5
+
+# Databricks SDK (optional - uncomment to connect to Databricks services)
+# databricks-sdk>=0.20.0
+# databricks-sql-connector>=2.9.0
+

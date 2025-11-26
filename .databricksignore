@@ -1,0 +1,79 @@
+# Databricks Apps Deployment - Ignore File
+# Files and directories to exclude during deployment
+
+# Python virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Frontend source files (we only need the built static files)
+frontend/node_modules/
+frontend/src/
+frontend/public/
+frontend/tsconfig.json
+frontend/tsconfig.node.json
+frontend/vite.config.ts
+frontend/index.html
+frontend/package.json
+frontend/package-lock.json
+frontend/.gitignore
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Database files (if any)
+*.db
+*.sqlite
+*.sqlite3
+
+# Documentation (optional - uncomment if you don't want to deploy docs)
+# README.md
+# docs/
+
+# Build scripts that aren't needed in production
+start.sh
+
